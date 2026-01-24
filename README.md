@@ -1,8 +1,9 @@
 <div align="center">
   
-
+hi i like wemmbu
+##### · · ─ ·✶· ─ · ·
 ![Kazyno](https://files.catbox.moe/sahdr9.png)
 
-##### art by me
-##### probably afk studying 
+art by me
+##### probably offtab please int w me tho!! i will respond when im ontab :p
 ### [straw.page](https://kazyno.straw.page)
