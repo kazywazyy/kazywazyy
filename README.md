@@ -1,7 +1,8 @@
 <div align="center">
+  
 
-![Kazyno](https://files.catbox.moe/l6gvbf.gif)
+![Kazyno](https://files.catbox.moe/sahdr9.png)
 
-##### lowk dk what's happening but it's chill
+##### art by me
 ##### probably afk studying 
 ### [straw.page](https://kazyno.straw.page)
