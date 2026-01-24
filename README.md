@@ -1,6 +1,6 @@
 <div align="center">
   
-hi i like wemmbu
+hi i like wemmbu a normal amount
 ##### · · ─ ·✶· ─ · ·
 ![Kazyno](https://files.catbox.moe/sahdr9.png)
 
